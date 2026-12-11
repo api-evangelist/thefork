@@ -72,7 +72,7 @@ TheFork is a leading European restaurant reservations marketplace, part of Tripa
 
 Everything profiled for TheFork is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/thefork/](https://apis.io/providers/thefork/)** — or go straight to one of the APIs or properties below.
 
-### APIs (10)
+### APIs (12)
 
 - [TheFork Customers API](https://apis.io/apis/thefork/thefork-customers-api/) — Look up customer and guest profile data.
 - [TheFork Orders API](https://apis.io/apis/thefork/thefork-orders-api/) — Open and close point-of-sale orders tied to reservations.
@@ -84,16 +84,24 @@ Everything profiled for TheFork is published on APIs.io rather than in this repo
 - [TheFork Logo API](https://apis.io/apis/thefork/thefork-logo-api/) — The Logo API from TheFork — 1 operation(s) for logo.
 - [TheFork Phone API](https://apis.io/apis/thefork/thefork-phone-api/) — The Phone API from TheFork — 3 operation(s) for phone.
 - [TheFork Review flow API](https://apis.io/apis/thefork/thefork-review-flow-api/) — The Review flow API from TheFork — 3 operation(s) for review flow.
+- [TheFork 1 API](https://apis.io/apis/thefork/thefork-1-api/) — The -1 API from TheFork, for -1.
+- [TheFork Authentication API](https://apis.io/apis/thefork/thefork-authentication-api/) — The Authentication API from TheFork, for authentication.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Thefork Webhooks](https://apis.io/asyncapis/thefork/thefork-webhooks/)
+
 #### Agentic access (1)
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Thefork Agentic Access](https://apis.io/agentic-access/thefork/thefork-agentic-access/)
+- [TheFork Agentic Access](https://apis.io/agentic-access/thefork/thefork-agentic-access/)
 
 #### JSON Schema (15)
 
@@ -119,8 +127,8 @@ The data models the API reads and writes.
 
 Data models expressed in JSON Structure.
 
-- [Thefork B2B Reservation Structure](https://apis.io/json-structure/thefork/thefork-b2b-reservation-structure/)
-- [Thefork Pos Order Structure](https://apis.io/json-structure/thefork/thefork-pos-order-structure/)
+- [TheFork B2B Reservation Structure](https://apis.io/json-structure/thefork/thefork-b2b-reservation-structure/)
+- [TheFork Pos Order Structure](https://apis.io/json-structure/thefork/thefork-pos-order-structure/)
 
 #### JSON-LD (3)
 
@@ -140,11 +148,11 @@ The provider's domain terms, defined.
 
 Example requests and responses.
 
-- [Thefork B2B Create Reservation Example](https://apis.io/examples/thefork/thefork-b2b-create-reservation-example/)
-- [Thefork B2B Find Customer By Phone Example](https://apis.io/examples/thefork/thefork-b2b-find-customer-by-phone-example/)
-- [Thefork B2B Get Reservation Example](https://apis.io/examples/thefork/thefork-b2b-get-reservation-example/)
-- [Thefork B2B Get Review Example](https://apis.io/examples/thefork/thefork-b2b-get-review-example/)
-- [Thefork Pos Create Order Example](https://apis.io/examples/thefork/thefork-pos-create-order-example/)
+- [TheFork B2B Create Reservation Example](https://apis.io/examples/thefork/thefork-b2b-create-reservation-example/)
+- [TheFork B2B Find Customer By Phone Example](https://apis.io/examples/thefork/thefork-b2b-find-customer-by-phone-example/)
+- [TheFork B2B Get Reservation Example](https://apis.io/examples/thefork/thefork-b2b-get-reservation-example/)
+- [TheFork B2B Get Review Example](https://apis.io/examples/thefork/thefork-b2b-get-review-example/)
+- [TheFork Pos Create Order Example](https://apis.io/examples/thefork/thefork-pos-create-order-example/)
 
 #### Collections (9)
 
@@ -160,6 +168,13 @@ Postman and Open Collection request collections.
 - [TheFork B2B Customers Reservations API](https://apis.io/collections/thefork/postman-thefork-reservations-api/)
 - [TheFork B2B Customers Reviews API](https://apis.io/collections/thefork/postman-thefork-reviews-api/)
 
+#### Overlays (2)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [TheFork Data Api Certification Overlay](https://apis.io/overlays/thefork/thefork-data-api-certification-overlay/)
+- [TheFork Review Flow Api Certification Overlay](https://apis.io/overlays/thefork/thefork-review-flow-api-certification-overlay/)
+
 #### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
@@ -171,32 +186,32 @@ Spectral rulesets for the provider's contracts.
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Thefork Authentication](https://apis.io/security/thefork/thefork-authentication/)
-- [Thefork Domain Security](https://apis.io/security/thefork/thefork-domain-security/)
+- [TheFork Authentication](https://apis.io/security/thefork/thefork-authentication/)
+- [TheFork Domain Security](https://apis.io/security/thefork/thefork-domain-security/)
 
 #### OAuth scopes (1)
 
 The permissions the API asks for.
 
-- [Thefork Scopes](https://apis.io/scopes/thefork/thefork-scopes/)
+- [TheFork Scopes](https://apis.io/scopes/thefork/thefork-scopes/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Thefork Plans Pricing](https://apis.io/plans/thefork/thefork-plans-pricing/)
+- [TheFork Plans Pricing](https://apis.io/plans/thefork/thefork-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Thefork Rate Limits](https://apis.io/rate-limits/thefork/thefork-rate-limits/)
+- [TheFork Rate Limits](https://apis.io/rate-limits/thefork/thefork-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Thefork Finops](https://apis.io/finops/thefork/thefork-finops/)
+- [TheFork Finops](https://apis.io/finops/thefork/thefork-finops/)
 
 ## Where to find this API
 
@@ -212,18 +227,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 40.5** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 41.1** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 71.4 |
-| Contract quality | 41.6 |
+| Contract quality | 43.1 |
 | Contract governance | 23.5 |
-| Operational transparency | 15.8 |
+| Operational transparency | 16.7 |
 | Developer ergonomics | 53.6 |
-| Access clarity | 28.9 |
+| Access clarity | 34.0 |
 
-**Agent readiness 27.0** — agent-aware
+**Agent readiness 29.1** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -233,10 +248,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
-| Error Semantics | — |
+| Error Semantics | verified |
 | OpenAPI Examples | verified |
 | Rate Limit Signal | derived (partial credit) |
-| Event Surface Described | unknown |
+| Event Surface Described | documented (partial credit) |
 | Agent Skills | — |
 | Well Known Catalog | — |
 | Consent Identity | — |
@@ -248,8 +263,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | — |
 | Operation Distinctiveness | — |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 30.4** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 24.5** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/thefork/](https://apis.io/providers/thefork/).
 
