@@ -103,7 +103,7 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [TheFork Agentic Access](https://apis.io/agentic-access/thefork/thefork-agentic-access/)
 
-#### JSON Schema (15)
+#### JSON Schema (17)
 
 The data models the API reads and writes.
 
@@ -115,6 +115,8 @@ The data models the API reads and writes.
 - [ReservationStatus](https://apis.io/schemas/thefork/thefork-b2b-reservation-status/)
 - [ReservationUpdateRequest](https://apis.io/schemas/thefork/thefork-b2b-reservation-update-request/)
 - [Review](https://apis.io/schemas/thefork/thefork-b2b-review/)
+- [oauthTokenRequest](https://apis.io/schemas/thefork/thefork-oauth-token-request/)
+- [oauthTokenResponse](https://apis.io/schemas/thefork/thefork-oauth-token-response/)
 - [Customer](https://apis.io/schemas/thefork/thefork-pos-customer/)
 - [Money](https://apis.io/schemas/thefork/thefork-pos-money/)
 - [Offer](https://apis.io/schemas/thefork/thefork-pos-offer/)
